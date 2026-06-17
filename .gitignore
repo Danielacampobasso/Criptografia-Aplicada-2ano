@@ -1,0 +1,22 @@
+# Build artifacts
+target/
+*.class
+*.jar
+
+# Keys & keystores — NEVER commit these
+*.p12
+*.pfx
+*.jks
+*.key
+*.pem
+
+# Crypto outputs / binaries
+*.der
+*.tsr
+*.enc
+
+# OS / IDE
+.DS_Store
+.idea/
+*.iml
+.vscode/
